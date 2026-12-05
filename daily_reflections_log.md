@@ -850,3 +850,10 @@ As the ancient Stoic philosopher Epictetus famously observed, "Wealth consists n
 True freedom isn't found in accumulating an endless supply of things, but in liberating yourself from the constant craving for them. When your peace of mind depends on acquiring the next lifestyle upgrade, you remain perpetually poor regardless of your bank balance. By intentionally practicing contentment with what you already own, you instantly achieve a level of abundance that money can never guarantee.
 
 **Today's Exercise:** Identify one non-essential item you were tempted to purchase today, consciously choose to pause the buy, and spend 30 seconds focusing on something you already own that fulfills that same underlying need.
+
+## Daily Reflection for 2026-12-05
+Marcus Aurelius once wrote, "Reject your sense of injury and the injury itself disappears."
+
+Most of the pain we feel from insults, slights, or setbacks doesn’t come from the event itself, but from the narrative we construct about being wronged. When someone acts rudely or plans fall through, the physical reality is simply a neutral event, whereas your ongoing distress is an internal interpretation. By refusing to label yourself as a victim in that moment, you immediately neutralize the emotional damage.
+
+**Today's Exercise:** The next time a minor frustration or perceived insult happens today, pause for five seconds, state the raw facts of what happened without any emotional commentary, and tell yourself, "I choose not to be harmed by this."
