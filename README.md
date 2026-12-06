@@ -2,13 +2,14 @@
 
 Welcome! This repository uses AI and GitHub Actions to generate a fresh, daily interpretation of Stoic philosophy every morning.
 
-## 🌟 Today's Stoic Reflection (2026-12-05)
+## 🌟 Today's Stoic Reflection (2026-12-06)
 
-Marcus Aurelius once wrote, "Reject your sense of injury and the injury itself disappears."
+"If you want to improve, be content to be thought foolish and stupid." — Epictetus
 
-Most of the pain we feel from insults, slights, or setbacks doesn’t come from the event itself, but from the narrative we construct about being wronged. When someone acts rudely or plans fall through, the physical reality is simply a neutral event, whereas your ongoing distress is an internal interpretation. By refusing to label yourself as a victim in that moment, you immediately neutralize the emotional damage.
+Real personal growth requires stepping into unfamiliar territory where mistakes and basic questions are unavoidable. Most people let the fear of looking incompetent trap them in their comfort zone, prioritizing the opinions of others over their own progress. By accepting the temporary awkwardness of being a beginner, you free your mind to focus entirely on learning rather than defending your ego.
 
-**Today's Exercise:** The next time a minor frustration or perceived insult happens today, pause for five seconds, state the raw facts of what happened without any emotional commentary, and tell yourself, "I choose not to be harmed by this."
+**Actionable Exercise for Today:** 
+Ask a direct question about something you don't fully understand during a conversation or meeting today, and resist the urge to apologize for asking or qualify it with a self-deprecating excuse.
 
 ---
 Please consider sponsoring me as a sign of support.
