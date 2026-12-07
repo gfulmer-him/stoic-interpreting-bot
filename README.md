@@ -2,14 +2,14 @@
 
 Welcome! This repository uses AI and GitHub Actions to generate a fresh, daily interpretation of Stoic philosophy every morning.
 
-## 🌟 Today's Stoic Reflection (2026-12-06)
+## 🌟 Today's Stoic Reflection (2026-12-07)
 
-"If you want to improve, be content to be thought foolish and stupid." — Epictetus
+"Everything we hear is an opinion, not a fact. Everything we see is a perspective, not the truth." — Marcus Aurelius
 
-Real personal growth requires stepping into unfamiliar territory where mistakes and basic questions are unavoidable. Most people let the fear of looking incompetent trap them in their comfort zone, prioritizing the opinions of others over their own progress. By accepting the temporary awkwardness of being a beginner, you free your mind to focus entirely on learning rather than defending your ego.
+Marcus Aurelius reminds us that our daily experiences and the commentary of others are filtered through subjective interpretations rather than objective reality. When we mistake our automatic judgments or other people's views for absolute truth, we needlessly invite frustration, anxiety, and conflict into our lives. By pausing to separate raw facts from personal narratives, we gain the mental space needed to respond to challenges with wisdom instead of emotional reactivity.
 
 **Actionable Exercise for Today:** 
-Ask a direct question about something you don't fully understand during a conversation or meeting today, and resist the urge to apologize for asking or qualify it with a self-deprecating excuse.
+When you feel triggered or annoyed by a situation today, pause and strip away your judgment by listing only the objective, unvarnished facts—for example, replacing "My coworker disrespects me by replying late" with simply "The email arrived four hours later than expected."
 
 ---
 Please consider sponsoring me as a sign of support.

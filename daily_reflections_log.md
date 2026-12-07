@@ -865,3 +865,11 @@ Real personal growth requires stepping into unfamiliar territory where mistakes 
 
 **Actionable Exercise for Today:** 
 Ask a direct question about something you don't fully understand during a conversation or meeting today, and resist the urge to apologize for asking or qualify it with a self-deprecating excuse.
+
+## Daily Reflection for 2026-12-07
+"Everything we hear is an opinion, not a fact. Everything we see is a perspective, not the truth." — Marcus Aurelius
+
+Marcus Aurelius reminds us that our daily experiences and the commentary of others are filtered through subjective interpretations rather than objective reality. When we mistake our automatic judgments or other people's views for absolute truth, we needlessly invite frustration, anxiety, and conflict into our lives. By pausing to separate raw facts from personal narratives, we gain the mental space needed to respond to challenges with wisdom instead of emotional reactivity.
+
+**Actionable Exercise for Today:** 
+When you feel triggered or annoyed by a situation today, pause and strip away your judgment by listing only the objective, unvarnished facts—for example, replacing "My coworker disrespects me by replying late" with simply "The email arrived four hours later than expected."
