@@ -2,14 +2,14 @@
 
 Welcome! This repository uses AI and GitHub Actions to generate a fresh, daily interpretation of Stoic philosophy every morning.
 
-## 🌟 Today's Stoic Reflection (2026-12-07)
+## 🌟 Today's Stoic Reflection (2026-12-08)
 
-"Everything we hear is an opinion, not a fact. Everything we see is a perspective, not the truth." — Marcus Aurelius
+As the Roman Stoic philosopher Seneca wisely observed, "If a man knows not which port he sails to, no wind is favorable." 
 
-Marcus Aurelius reminds us that our daily experiences and the commentary of others are filtered through subjective interpretations rather than objective reality. When we mistake our automatic judgments or other people's views for absolute truth, we needlessly invite frustration, anxiety, and conflict into our lives. By pausing to separate raw facts from personal narratives, we gain the mental space needed to respond to challenges with wisdom instead of emotional reactivity.
+Without a clear understanding of your core values and long-term purpose, even the luckiest opportunities can feel meaningless or overwhelming. When you do not know what you are aiming for, every decision becomes random, and even favorable circumstances fail to move your life forward. Stoicism reminds us that clarity of direction must come from within before we can make good use of the world around us.
 
 **Actionable Exercise for Today:** 
-When you feel triggered or annoyed by a situation today, pause and strip away your judgment by listing only the objective, unvarnished facts—for example, replacing "My coworker disrespects me by replying late" with simply "The email arrived four hours later than expected."
+Write down your single highest priority for the day on a sticky note. Before taking on any new task or saying "yes" to a request today, check it against that note and ask yourself, "Does this help me reach my destination, or is it just blowing me off course?"
 
 ---
 Please consider sponsoring me as a sign of support.
