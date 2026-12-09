@@ -881,3 +881,10 @@ Without a clear understanding of your core values and long-term purpose, even th
 
 **Actionable Exercise for Today:** 
 Write down your single highest priority for the day on a sticky note. Before taking on any new task or saying "yes" to a request today, check it against that note and ask yourself, "Does this help me reach my destination, or is it just blowing me off course?"
+
+## Daily Reflection for 2026-12-09
+"Waste no more time arguing about what a good man should be. Be one." — Marcus Aurelius
+
+It is easy to get caught up endlessly debating ethics, offering unsolicited advice, or intellectualizing how people ought to behave. Marcus Aurelius reminds us that true character is never built through words or abstract ideals, but through concrete choices made in real time. Living virtuously requires us to stop performing goodness for an audience and simply put integrity into practice.
+
+**Today's Exercise:** Pick one moment today where you are tempted to lecture someone or complain about a situation, and instead quietly take a helpful, constructive action without telling anyone or seeking recognition.
