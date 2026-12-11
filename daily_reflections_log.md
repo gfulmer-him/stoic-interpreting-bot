@@ -888,3 +888,10 @@ Write down your single highest priority for the day on a sticky note. Before tak
 It is easy to get caught up endlessly debating ethics, offering unsolicited advice, or intellectualizing how people ought to behave. Marcus Aurelius reminds us that true character is never built through words or abstract ideals, but through concrete choices made in real time. Living virtuously requires us to stop performing goodness for an audience and simply put integrity into practice.
 
 **Today's Exercise:** Pick one moment today where you are tempted to lecture someone or complain about a situation, and instead quietly take a helpful, constructive action without telling anyone or seeking recognition.
+
+## Daily Reflection for 2026-12-11
+In the words of the ancient Stoic philosopher Epictetus: "How long are you going to wait before you demand the best for yourself?"
+
+Epictetus isn't asking us to chase perfection or material luxury, but rather challenging our habit of delaying personal integrity. We frequently postpone living with focus, emotional discipline, and purpose until conditions feel easier or more convenient. Demanding the best for yourself simply means deciding right now that your choices and actions will reflect the standard you know you are capable of holding.
+
+**Today's Exercise:** Pick one small boundary you have been letting slide—whether it is complaining, procrastinating on an uncomfortable task, or mindlessly scrolling—and hold yourself to a strict, zero-tolerance standard for the remainder of the day.
