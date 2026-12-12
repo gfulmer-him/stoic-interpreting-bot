@@ -902,3 +902,11 @@ In the words of Seneca, "To be everywhere is to be nowhere."
 When we constantly divide our attention among endless notifications, open browser tabs, and competing ambitions, we end up fully engaged in none of them. Seneca recognized that scattering our focus depletes our mental energy, leaving us feeling overwhelmed yet strangely unproductive. True presence requires us to prune away unnecessary distractions so we can bring our full character and energy to the task right in front of us.
 
 **Today's Exercise:** Pick one single task today—whether reading a chapter, writing an email, or having a conversation—and give it your undivided attention for twenty minutes with all notifications turned off and zero tab-switching.
+
+## Daily Reflection for 2026-12-12
+"All cruelty springs from weakness," wrote the Roman Stoic philosopher Seneca. 
+
+When people act cruelly, lash out, or try to diminish others, it is rarely a sign of power; rather, it is a defensive reaction born from internal insecurity, fear, or an inability to manage their own emotions. True strength lies in self-mastery, emotional resilience, and maintaining composure under pressure. Recognizing that hostility stems from inner weakness allows us to respond with firm boundaries and steady calm rather than taking the attack personally or escalating the conflict.
+
+**Today's Actionable Exercise:** 
+If you encounter someone acting harsh, rude, or passive-aggressive today, pause for three seconds, mentally remind yourself, *"This behavior comes from their weakness, not my worth,"* and choose to respond with calm composure rather than anger.
