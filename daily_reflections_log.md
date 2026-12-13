@@ -910,3 +910,11 @@ When people act cruelly, lash out, or try to diminish others, it is rarely a sig
 
 **Today's Actionable Exercise:** 
 If you encounter someone acting harsh, rude, or passive-aggressive today, pause for three seconds, mentally remind yourself, *"This behavior comes from their weakness, not my worth,"* and choose to respond with calm composure rather than anger.
+
+## Daily Reflection for 2026-12-13
+"How much more grievous are the consequences of anger than the causes of it." — Marcus Aurelius
+
+Most things that spark our temper—a rude comment, bad traffic, or a minor inconvenience—are trivial and momentary. Yet when we react in rage, the resulting damage to our relationships, self-respect, and peace of mind is far worse than the original offense. Stoicism reminds us that while we cannot always prevent frustrating events, we can prevent ourselves from turning a small spark into a destructive wildfire.
+
+**Actionable Exercise for Today:**
+When you feel a flash of irritation today, practice the Stoic Pause: take two deep breaths and ask yourself, *"Is my reaction going to cost me more than the thing that bothered me?"* If the answer is yes, choose to let it go.
