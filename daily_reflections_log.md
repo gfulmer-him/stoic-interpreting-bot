@@ -918,3 +918,10 @@ Most things that spark our temper—a rude comment, bad traffic, or a minor inco
 
 **Actionable Exercise for Today:**
 When you feel a flash of irritation today, practice the Stoic Pause: take two deep breaths and ask yourself, *"Is my reaction going to cost me more than the thing that bothered me?"* If the answer is yes, choose to let it go.
+
+## Daily Reflection for 2026-12-15
+"Begin at once to live, and count each separate day as a separate life." — Seneca
+
+We often postpone our actual living for a future that may never arrive, treating today as merely a waiting room. Seneca reminds us that every morning grants us a fresh, self-contained lifespan that requires no baggage from yesterday and makes no promises about tomorrow. By viewing each day as a complete life in miniature, you reclaim your focus and give full value to the present moment.
+
+**Today's Exercise:** Tonight before you go to sleep, mentally close out your "lifetime" for today by writing down one choice you are proud of making, and consciously release any regrets or anxieties before you close your eyes.
