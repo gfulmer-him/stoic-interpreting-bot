@@ -2,13 +2,13 @@
 
 Welcome! This repository uses AI and GitHub Actions to generate a fresh, daily interpretation of Stoic philosophy every morning.
 
-## 🌟 Today's Stoic Reflection (2026-12-15)
+## 🌟 Today's Stoic Reflection (2026-12-16)
 
-"Begin at once to live, and count each separate day as a separate life." — Seneca
+"It is not that we have a short time to live, but that we waste a lot of it." — Seneca
 
-We often postpone our actual living for a future that may never arrive, treating today as merely a waiting room. Seneca reminds us that every morning grants us a fresh, self-contained lifespan that requires no baggage from yesterday and makes no promises about tomorrow. By viewing each day as a complete life in miniature, you reclaim your focus and give full value to the present moment.
+We often complain that life is too short, yet we routinely trade away precious hours to trivial distractions, mindless scrolling, and anxiety over things outside our control. Seneca reminds us that time isn't inherently scarce; rather, our carelessness makes it feel that way when we treat our days as an infinite resource. Reclaiming your life isn't about rushing through a heavy checklist, but about directing your intentional focus toward what actually aligns with your values.
 
-**Today's Exercise:** Tonight before you go to sleep, mentally close out your "lifetime" for today by writing down one choice you are proud of making, and consciously release any regrets or anxieties before you close your eyes.
+**Today's Exercise:** Identify one habitual time-wasters in your day—such as compulsively checking your phone—and pause for ten seconds before doing it. Use that brief pause to consciously redirect those next fifteen minutes toward a focused activity that genuinely matters to you.
 
 ---
 Please consider sponsoring me as a sign of support.
