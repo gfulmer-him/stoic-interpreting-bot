@@ -2,13 +2,14 @@
 
 Welcome! This repository uses AI and GitHub Actions to generate a fresh, daily interpretation of Stoic philosophy every morning.
 
-## 🌟 Today's Stoic Reflection (2026-12-16)
+## 🌟 Today's Stoic Reflection (2026-12-17)
 
-As the Roman Stoic philosopher Seneca wrote, "No person was ever wise by chance."
+"Wherever there is a human being, there is an opportunity for a kindness." — Seneca
 
-Wisdom isn't an accident or a stroke of good luck; it is the result of a deliberate, daily commitment to choose reason over impulse. We often admire people who remain calm and clear-headed under pressure, but that inner strength is forged through consistent, intentional effort. If you want to navigate life's inevitable challenges with clarity, you must actively train your mind rather than expecting to respond wisely by default.
+Seneca reminds us that our duty to act with empathy isn't reserved for special occasions or close friends, but applies to every single person we cross paths with daily. In Stoicism, the concept of cosmopolitanism teaches that we are all part of a single human family, making every interaction a chance to practice good character. Choosing to respond with goodwill—even to strangers or difficult people—strengthens your own virtue and reduces unnecessary friction in the world around you.
 
-**Today's Exercise:** At the first sign of frustration or stress today, pause for ten seconds and ask yourself: *"What does the wise response look like right now?"* before you speak or act.
+**Actionable Exercise for Today:** 
+Identify one routine interaction today—with a barista, a coworker, or a neighbor—and deliberately offer them your full patience, a genuine compliment, or a small gesture of assistance without expecting anything in return.
 
 ---
 Please consider sponsoring me as a sign of support.
