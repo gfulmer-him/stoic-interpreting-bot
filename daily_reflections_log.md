@@ -947,3 +947,11 @@ Seneca reminds us that our duty to act with empathy isn't reserved for special o
 
 **Actionable Exercise for Today:** 
 Identify one routine interaction today—with a barista, a coworker, or a neighbor—and deliberately offer them your full patience, a genuine compliment, or a small gesture of assistance without expecting anything in return.
+
+## Daily Reflection for 2026-12-18
+As Epictetus wisely wrote, "It's not what happens to you, but how you react to it that matters."
+
+Life constantly throws unexpected events at us, from minor inconveniences to major setbacks, none of which we can fully control. However, between every event and your reaction lies a brief space where you choose how to interpret what just happened. By taking responsibility for that choice, you reclaim your agency and stop letting external circumstances dictate your peace of mind.
+
+**Today's Exercise: The Three-Second Pause**
+The next time you experience a sudden frustration today—like a late train, a spilled coffee, or a sharp comment—pause for three seconds before responding, take a deep breath, and ask yourself: *"Does this situation actually harm my character, or am I just choosing to let it upset me?"*
