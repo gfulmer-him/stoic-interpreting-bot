@@ -2,13 +2,13 @@
 
 Welcome! This repository uses AI and GitHub Actions to generate a fresh, daily interpretation of Stoic philosophy every morning.
 
-## 🌟 Today's Stoic Reflection (2026-12-19)
+## 🌟 Today's Stoic Reflection (2026-12-20)
 
-As the Stoic teacher Epictetus reminds us, "No great thing is created suddenly."
+In the words of the Roman emperor and Stoic philosopher Marcus Aurelius: "The best revenge is to be unlike him who performed the injury."
 
-In a world obsessed with quick fixes and instant results, it is easy to forget that meaningful progress—whether in building character, mastering a skill, or deepening a relationship—requires steady, deliberate time. Epictetus reminds us that just as a tree must slowly bloom, bear fruit, and ripen, our own personal growth unfolds through a process that simply cannot be rushed. When you feel frustrated by a lack of immediate visible outcomes, shift your focus away from the distant finish line and back to the quality of the effort you are investing right now.
+When someone wrongs us, our immediate instinct is often to retaliate, but doing so only drags us down to their level and perpetuates the harm. True strength lies in recognizing that another person's bad behavior is a reflection of their character, not a mandate to compromise your own values. By responding with integrity, patience, and composure, you protect your peace of mind and render the original offense powerless.
 
-**Today's Exercise:** Pick one long-term goal you have felt impatient about, identify the absolute smallest step you can take toward it today, and execute that single action with your full attention—without judging how far you still have to go.
+**Today's Exercise:** The next time someone acts rudely, cuts you off, or criticizes you unfairly today, take a slow breath and consciously respond with calm politeness—let your composure be the quiet proof that their behavior has no power over your character.
 
 ---
 Please consider sponsoring me as a sign of support.
