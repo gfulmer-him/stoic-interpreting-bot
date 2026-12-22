@@ -969,3 +969,10 @@ In the words of the Roman emperor and Stoic philosopher Marcus Aurelius: "The be
 When someone wrongs us, our immediate instinct is often to retaliate, but doing so only drags us down to their level and perpetuates the harm. True strength lies in recognizing that another person's bad behavior is a reflection of their character, not a mandate to compromise your own values. By responding with integrity, patience, and composure, you protect your peace of mind and render the original offense powerless.
 
 **Today's Exercise:** The next time someone acts rudely, cuts you off, or criticizes you unfairly today, take a slow breath and consciously respond with calm politeness—let your composure be the quiet proof that their behavior has no power over your character.
+
+## Daily Reflection for 2026-12-22
+Marcus Aurelius famously wrote, "The soul becomes dyed with the color of its thoughts."
+
+This means that your internal character and overall outlook are direct products of what you repeatedly focus on. If you regularly dwell on anxiety, outrage, or self-doubt, those mental habits slowly saturate your entire experience of life. By intentionally practicing constructive, rational, and compassionate thinking, you gradually build a resilient mind capable of staying calm in any situation.
+
+**Actionable Exercise for Today:** Perform a quick "mental dye check"—the next time you catch yourself spiraling into frustration or worry, pause for ten seconds, name the emotion without judgment, and consciously reframe the moment with one objective, rational fact about what is actually within your control.
