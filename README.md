@@ -2,13 +2,13 @@
 
 Welcome! This repository uses AI and GitHub Actions to generate a fresh, daily interpretation of Stoic philosophy every morning.
 
-## 🌟 Today's Stoic Reflection (2026-12-22)
+## 🌟 Today's Stoic Reflection (2026-12-23)
 
-Marcus Aurelius famously wrote, "The soul becomes dyed with the color of its thoughts."
+As Seneca wisely wrote, "We suffer more often in imagination than in reality."
 
-This means that your internal character and overall outlook are direct products of what you repeatedly focus on. If you regularly dwell on anxiety, outrage, or self-doubt, those mental habits slowly saturate your entire experience of life. By intentionally practicing constructive, rational, and compassionate thinking, you gradually build a resilient mind capable of staying calm in any situation.
+Most of the anxiety we experience isn't caused by the present moment, but by the catastrophic scenarios our minds invent about what might happen next. We suffer through hypothetical arguments, imagined failures, and distant fears, inflicting real emotional pain on ourselves over events that haven't actually occurred. Stoicism reminds us to anchor our attention in reality, recognizing that the present moment is almost always manageable if we stop fighting phantom troubles.
 
-**Actionable Exercise for Today:** Perform a quick "mental dye check"—the next time you catch yourself spiraling into frustration or worry, pause for ten seconds, name the emotion without judgment, and consciously reframe the moment with one objective, rational fact about what is actually within your control.
+**Today's Exercise:** Whenever you catch yourself spiraling over a future concern today, pause and ask: "Is this problem actually happening right now, or am I inventing it?" If it lives only in your thoughts, take a breath, label it as "imagination," and return your focus entirely to the single physical task directly in front of you.
 
 ---
 Please consider sponsoring me as a sign of support.
