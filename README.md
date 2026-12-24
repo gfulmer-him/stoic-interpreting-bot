@@ -2,13 +2,13 @@
 
 Welcome! This repository uses AI and GitHub Actions to generate a fresh, daily interpretation of Stoic philosophy every morning.
 
-## 🌟 Today's Stoic Reflection (2026-12-23)
+## 🌟 Today's Stoic Reflection (2026-12-24)
 
-As Seneca wisely wrote, "We suffer more often in imagination than in reality."
+As Marcus Aurelius wrote, "Very little is needed to make a happy life; it is all within yourself, in your way of thinking."
 
-Most of the anxiety we experience isn't caused by the present moment, but by the catastrophic scenarios our minds invent about what might happen next. We suffer through hypothetical arguments, imagined failures, and distant fears, inflicting real emotional pain on ourselves over events that haven't actually occurred. Stoicism reminds us to anchor our attention in reality, recognizing that the present moment is almost always manageable if we stop fighting phantom troubles.
+We often convince ourselves that peace of mind depends on external circumstances—getting a promotion, earning more money, or changing someone else's behavior. In reality, your experience of life is determined not by what happens around you, but by the perspective you choose to apply to those events. When you shift your focus from trying to control external conditions to mastering your internal responses, contentment becomes an immediate choice rather than a distant goal.
 
-**Today's Exercise:** Whenever you catch yourself spiraling over a future concern today, pause and ask: "Is this problem actually happening right now, or am I inventing it?" If it lives only in your thoughts, take a breath, label it as "imagination," and return your focus entirely to the single physical task directly in front of you.
+**Today's Exercise:** The moment you feel frustration or dissatisfaction today, pause for ten seconds and ask yourself: *"What story am I telling myself about this situation, and how can I reframe it to regain my peace?"*
 
 ---
 Please consider sponsoring me as a sign of support.
