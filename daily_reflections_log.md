@@ -990,3 +990,11 @@ As Marcus Aurelius wrote, "Very little is needed to make a happy life; it is all
 We often convince ourselves that peace of mind depends on external circumstances—getting a promotion, earning more money, or changing someone else's behavior. In reality, your experience of life is determined not by what happens around you, but by the perspective you choose to apply to those events. When you shift your focus from trying to control external conditions to mastering your internal responses, contentment becomes an immediate choice rather than a distant goal.
 
 **Today's Exercise:** The moment you feel frustration or dissatisfaction today, pause for ten seconds and ask yourself: *"What story am I telling myself about this situation, and how can I reframe it to regain my peace?"*
+
+## Daily Reflection for 2026-12-25
+"Difficulties strengthen the mind, as labor does the body." — Seneca
+
+Just as physical muscles grow stronger by pushing against heavy resistance, our mental resilience develops when we actively face adversity rather than avoid it. When we view life's daily obstacles as necessary training sessions rather than unfair interruptions, we begin to build real inner stability. Every unexpected hardship is simply weight on the barbell of your mind, giving you a chance to practice patience, clarity, and courage.
+
+**Today's Exercise:** 
+When you encounter a frustrating obstacle today—whether it is a delayed train, a difficult conversation, or a technology glitch—pause for five seconds and tell yourself, "This is my mental workout." Name the specific quality you need to practice right now (such as patience, composure, or adaptability), and deliberately choose to demonstrate that quality instead of reacting with irritation.
