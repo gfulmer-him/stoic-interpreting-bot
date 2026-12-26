@@ -998,3 +998,10 @@ Just as physical muscles grow stronger by pushing against heavy resistance, our 
 
 **Today's Exercise:** 
 When you encounter a frustrating obstacle today—whether it is a delayed train, a difficult conversation, or a technology glitch—pause for five seconds and tell yourself, "This is my mental workout." Name the specific quality you need to practice right now (such as patience, composure, or adaptability), and deliberately choose to demonstrate that quality instead of reacting with irritation.
+
+## Daily Reflection for 2026-12-26
+"First say to yourself what you would be; and then do what you have to do." — Epictetus
+
+Epictetus is pointing out that meaningful progress begins with defining your core values and character before taking action. Without a clear internal compass, we drift through the day simply reacting to whatever demands our immediate attention. Once you explicitly decide the kind of person you aim to be, your daily choices stop feeling overwhelming and simply become a matter of consistent execution.
+
+**Today's Exercise:** Pick one trait you want to embody today—such as "patient," "focused," or "reliable"—and write it down where you can see it. Before making any decision or responding to a frustrating situation today, pause and ask yourself one question: "What would a [chosen trait] person do right now?"
