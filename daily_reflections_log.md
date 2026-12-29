@@ -1019,3 +1019,10 @@ In the words of the ancient Stoic teacher Epictetus, "Keep silence for the most 
 In a noisy modern world, we often feel pressured to react instantly and fill every gap with our opinions. Epictetus reminds us that words carry real weight, and speaking impulsively frequently leads to unnecessary conflict, regret, or wasted energy. By practicing intentional silence, we conserve our attention and ensure that when we do choose to speak, our words are deliberate and impactful.
 
 **Today's Exercise:** During your next meeting or conversation, practice the "two-second pause." Wait two full seconds after someone finishes speaking before you respond, using that brief moment to ask yourself if what you are about to say is truly necessary.
+
+## Daily Reflection for 2026-12-29
+"If it is not right do not do it; if it is not true do not say it." — Marcus Aurelius
+
+Marcus Aurelius cuts through the complexity of daily life by offering a refreshingly simple filter for our choices and words. We frequently waste energy overcomplicating decisions with self-serving rationalizations, but true character relies on aligning our behavior with justice and our speech with honest reality. By eliminating gray areas and petty deceits, this rule frees us from future regret and builds unshakeable self-respect.
+
+**Today's Exercise:** Before you send a text, join a conversation, or make a minor decision today, pause for three seconds and ask yourself: *Is this completely true, and is it genuinely the right thing to do?* If the answer to either question is no, practice the strength of silence and abstention.
