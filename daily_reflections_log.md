@@ -1040,3 +1040,10 @@ As the Roman Stoic philosopher Seneca once wrote, "If a man knows not which port
 Without a clear intention or destination, even the most promising opportunities feel overwhelming or useless because you lack a framework to evaluate them. Stoicism teaches us that external events—the "winds" of fortune, circumstances, or other people's opinions—only work in your favor when you know what values you are striving to embody. Once you define your core priorities, every shift in life changes from aimless drifting into deliberate progress.
 
 **Today's Exercise:** Write down the single main outcome or character trait you want to prioritize today, and before making any major decision, ask yourself: *"Does this bring me closer to my chosen port?"*
+
+## Daily Reflection for 2027-01-01
+"Waste no more time arguing about what a good man should be. Be one." — Marcus Aurelius
+
+It is easy to get caught up in endless debates about ethics, justice, and how other people ought to behave while ignoring our own personal conduct. Marcus Aurelius reminds us that true virtue is defined not by our theoretical ideals or public statements, but by the tangible choices we make each day. Instead of discussing what a good person looks like, we must simply embody integrity, patience, and responsibility right now.
+
+**Today's Exercise:** Pick one situation today where you feel tempted to give advice, complain, or debate about what is right, and instead quietly do the virtuous thing without seeking recognition or saying a word about it.
